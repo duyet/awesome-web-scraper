@@ -55,6 +55,7 @@ A collection of awesome web scaper, crawler.
 * [gocrawl](https://github.com/PuerkitoBio/gocrawl) - Polite, slim and concurrent web crawler.
 * [fetchbot](https://github.com/PuerkitoBio/fetchbot) - A simple and flexible web crawler that follows the robots.txt policies and crawl delays.
 * [huntsman](https://github.com/TulipFarm/huntsman) - Self-hosted scraper that turns any page into clean Markdown, with a Firecrawl-compatible API and JavaScript rendering through Lightpanda.
+* [BotRange](https://github.com/WebDecoy/botrange) - CLI that shows which kinds of client (curl, a Chrome TLS-fingerprinted HTTP client, fake crawlers, automated Chrome) a site's bot defenses allow, challenge or block.
 
 ## Rust
 * [scraper](https://github.com/causal-agent/scraper) - HTML parsing and querying with CSS selectors.
