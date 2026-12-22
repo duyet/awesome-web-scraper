@@ -25,6 +25,8 @@ A collection of awesome web scaper, crawler.
 * [Scrapegraph-ai](https://github.com/VinciGit00/Scrapegraph-ai) - An open source library for making scraping with the use of the AI
 * [parse-everything](https://github.com/zenkdom/parse-everything-global) - Python library and anti-bot scraping client with Playwright stealth automation and TLS impersonation.
 
+* [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source LLM-friendly web crawler and scraper that outputs clean Markdown.
+
 ## PHP 
 * [Goutte](https://github.com/FriendsOfPHP/Goutte) - Goutte, a simple PHP Web Scraper.
 * [DiDOM](https://github.com/Imangazaliev/DiDOM) - Simple and fast HTML parser.
